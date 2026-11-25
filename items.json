@@ -709,15 +709,11 @@
     "ItemName": "Arfa Red Lobia 1KG",
     "UrduName": "Arfa Red Lobia 1KG"
   },
-  {
-    "ItemCode": "7887722103558",
-    "ItemName": "Arfa Gurh 1KG",
-    "UrduName": "Arfa Gurh 1KG"
-  },
+
   {
     "ItemCode": "7887722103559",
-    "ItemName": "Arfa Gurh 1KG",
-    "UrduName": "Arfa Gurh 1KG"
+    "ItemName": "Desi Gurh 1KG",
+    "UrduName": "ارفی دیسی گڑھ 1 کلو"
   },
   {
     "ItemCode": "7887722103560",
@@ -1974,16 +1970,7 @@
     "ItemName": "Arfa Desi Shakar 1 Kg Pack",
     "UrduName": "Arfa Desi Shakar 1 Kg Pack"
   },
-  {
-    "ItemCode": "92777562",
-    "ItemName": "Desi Gurh 1 Kg Pack",
-    "UrduName": "دیسی گڑھ 1 کلو"
-  },
-  {
-    "ItemCode": "92777563",
-    "ItemName": "Arfa Maida 1 Kg Pack",
-    "UrduName": "Arfa Maida 1 Kg Pack"
-  },
+
   {
     "ItemCode": "92777564",
     "ItemName": "Arfa Suji 500 Gm Pack",
